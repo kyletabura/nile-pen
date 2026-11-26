@@ -34,7 +34,7 @@ An independent publication covering South Sudan politics, human rights, water an
 - Email notifications for new pitches/messages and a newsletter sending provider are not set up yet (undecided).
 
 ## Brand Commitments
-- Name: The Nile Pen. Logo: red square with a white "N".
+- Name: The Nile Pen. Logo: Dalia's pen-and-Nile mark (`site/public/logo-mark.svg`, chosen 22 Nov 2026), serif spaced capitals; slogan "Young Nation Speaks".
 - Colours: ink #121417, red #c4262e (hover #a51d24), light red on dark #ff8a8f. Barlow Condensed for headlines, Nunito Sans for body and UI.
 - The public site's design (from the design handoff) is final; content changes, the look does not.
 

@@ -1,3 +1,4 @@
+import '@fontsource/libre-baskerville/400.css';
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import { createBrowserRouter, RouterProvider, Navigate } from 'react-router-dom';
@@ -22,7 +23,7 @@ import Guide from './pages/Guide.jsx';
 
 function Gate() {
   const { loading, session, editor, signOut, needsMfa, recovery, reload, endRecovery } = useAuth();
-  if (loading) return <div style={{ display: 'grid', placeItems: 'center', height: '100%' }}><span className="brand-mark" aria-label="Loading">N</span></div>;
+  if (loading) return <div style={{ display: 'grid', placeItems: 'center', height: '100%' }}><img className="brand-mark" src="/logo-mark.svg" alt="Loading" /></div>;
   if (!session) return <Login />;
   // an account with an authenticator app must enter its code before anything else (including a password reset)
   if (needsMfa) return <MfaChallenge onDone={() => reload()} onCancel={() => signOut()} />;

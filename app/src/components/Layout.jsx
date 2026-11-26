@@ -46,8 +46,8 @@ export default function Layout() {
       {navOpen && <div className="scrim" onClick={() => setNavOpen(false)} />}
       <aside className="sidebar" aria-label="Main">
         <NavLink to="/" className="brand">
-          <span className="brand-mark">N</span>
-          <span><span className="brand-name">The Nile Pen</span><br /><span className="brand-sub">Newsroom</span></span>
+          <img className="brand-mark" src="/logo-mark.svg" alt="" />
+          <span><span className="brand-name">The Nile Pen</span><br /><span className="brand-sub">Young Nation Speaks</span></span>
         </NavLink>
         <nav className="nav">
           {NAV.map((n, i) => n.to ? (

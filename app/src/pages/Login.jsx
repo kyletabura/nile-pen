@@ -63,8 +63,8 @@ export default function Login() {
           <path d="M-60 540 C 220 450, 520 660, 880 520" fill="none" stroke="#c4262e" strokeOpacity="0.9" strokeWidth="5" />
         </svg>
         <div className="row" style={{ position: 'relative' }}>
-          <span className="brand-mark">N</span>
-          <span className="brand-name" style={{ color: '#fff' }}>The Nile Pen</span>
+          <img className="brand-mark" src="/logo-mark.svg" alt="" />
+          <span><span className="brand-name" style={{ color: '#fff' }}>The Nile Pen</span><br /><span className="brand-sub" style={{ color: '#9fd6de' }}>Young Nation Speaks</span></span>
         </div>
         <div style={{ position: 'relative' }}>
           <p className="quote" style={{ margin: 0 }}>Independent voices, edited with care.</p>

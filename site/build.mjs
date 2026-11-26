@@ -231,7 +231,7 @@ const headFor = (m, html) => {
 };
 
 // 7b. SEO extras: structured data, crawlable fallback content, feed link
-const ORG = { '@type': 'NewsMediaOrganization', '@id': SITE + '/#org', name: 'The Nile Pen', url: SITE + '/',
+const ORG = { '@type': 'NewsMediaOrganization', '@id': SITE + '/#org', name: 'The Nile Pen', slogan: 'Young Nation Speaks', url: SITE + '/',
   logo: { '@type': 'ImageObject', url: SITE + '/icon-512.png', width: 512, height: 512 },
   founder: { '@type': 'Person', name: 'Dalia Mori Wanki' }, publishingPrinciples: SITE + '/about' };
 const WEBSITE = { '@type': 'WebSite', '@id': SITE + '/#website', name: 'The Nile Pen', url: SITE + '/', inLanguage: 'en', publisher: { '@id': SITE + '/#org' } };

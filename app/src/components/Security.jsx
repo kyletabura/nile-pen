@@ -79,7 +79,7 @@ export function AuthCard({ icon: Icon, title, children, foot }) {
   return (
     <div className="login-form" style={{ minHeight: '100%' }}>
       <div className="card" style={{ width: 'min(440px, 100%)', padding: 28, display: 'flex', flexDirection: 'column', gap: 18 }}>
-        <div className="row"><span className="brand-mark">N</span><span className="brand-name">The Nile Pen</span></div>
+        <div className="row"><img className="brand-mark" src="/logo-mark.svg" alt="" /><span className="brand-name">The Nile Pen</span></div>
         <div>
           <h1 className="page-title row" style={{ gap: 10 }}>{Icon && <Icon size={26} color="#c4262e" />}{title}</h1>
         </div>

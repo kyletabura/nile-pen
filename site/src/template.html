@@ -7,6 +7,7 @@
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://thenilepen.com/">
   <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="icon" type="image/svg+xml" href="/logo-mark.svg">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
   <meta property="og:type" content="website">
@@ -30,7 +31,8 @@
 <x-dc>
 <helmet>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<style>/* vietnamese */
+<style>@font-face{font-family:'Libre Baskerville';font-style:normal;font-weight:400;font-display:swap;src:url('/assets/libre-baskerville-400.woff2') format('woff2')}
+/* vietnamese */
 @font-face {
   font-family: 'Barlow Condensed';
   font-style: normal;
@@ -351,7 +353,7 @@ input::placeholder,textarea::placeholder{color:#8a8f95}
   <sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
     <div style="position:fixed;inset:0;z-index:100;background:#121417;color:#fff;display:flex;flex-direction:column;padding:16px 16px 28px;overflow-y:auto">
       <div style="display:flex;justify-content:space-between;align-items:center;padding:6px 4px 18px">
-        <a href="#/" sc-camel-on-click="{{ closeMenu }}" style="display:flex;align-items:center;gap:10px;color:#fff" style-hover="color:#fff"><span style="width:36px;height:36px;border-radius:50%;background:#c4262e;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:18px">N</span><span style="font-weight:900;font-size:19px">The Nile Pen</span></a>
+        <a href="#/" sc-camel-on-click="{{ closeMenu }}" style="display:flex;align-items:center;gap:10px;color:#fff" style-hover="color:#fff"><img src="/logo-mark.svg" alt="" width="40" height="40" style="flex:none;width:40px;height:40px;border-radius:50%"><span style="display:flex;flex-direction:column;gap:3px;white-space:nowrap"><span style="font-family:'Libre Baskerville',Georgia,serif;font-size:14px;line-height:1.2;letter-spacing:.14em;text-transform:uppercase">The Nile Pen</span><span style="font-size:11px;line-height:1.2;font-weight:700;letter-spacing:.04em;color:#9fd6de">Young Nation Speaks</span></span></a>
         <button sc-camel-on-click="{{ closeMenu }}" aria-label="Close menu" style="width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;font-size:22px;cursor:pointer">✕</button>
       </div>
       <nav style="display:flex;flex-direction:column">
@@ -421,8 +423,7 @@ input::placeholder,textarea::placeholder{color:#8a8f95}
       <header style="position:absolute;top:0;left:0;right:0;z-index:10;background:linear-gradient(180deg,rgba(18,20,23,.85) 0%,rgba(18,20,23,.45) 60%,rgba(18,20,23,0) 100%);padding-bottom:28px">
           <div style="max-width:1400px;margin:0 auto;padding:{{ hdrPad }};display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:nowrap">
         <a href="#/" style="flex:none;display:flex;align-items:center;gap:12px;color:#fff" style-hover="color:#fff">
-          <span style="width:38px;height:38px;border-radius:50%;background:#c4262e;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:19px;color:#fff">N</span>
-          <span style="font-weight:900;font-size:{{ logoSize }};letter-spacing:-.01em;white-space:nowrap">The Nile Pen</span>
+          <img src="/logo-mark.svg" alt="" width="42" height="42" style="flex:none;width:42px;height:42px;border-radius:50%"><span style="display:flex;flex-direction:column;gap:3px;white-space:nowrap"><span style="font-family:'Libre Baskerville',Georgia,serif;font-size:{{ logoSize }};line-height:1.2;letter-spacing:.14em;text-transform:uppercase">The Nile Pen</span><span style="font-size:{{ sloganSize }};line-height:1.2;font-weight:700;letter-spacing:.04em;color:#9fd6de">Young Nation Speaks</span></span>
         </a>
         <sc-if value="{{ desk }}" hint-placeholder-val="{{ true }}"><nav style="flex:0 1 auto;min-width:0;display:flex;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:2px;padding:6px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)">
           <sc-for list="{{ nav }}" as="n" hint-placeholder-count="8">
@@ -459,8 +460,7 @@ input::placeholder,textarea::placeholder{color:#8a8f95}
         <header style="position:absolute;top:0;left:0;right:0;z-index:10;background:linear-gradient(180deg,rgba(18,20,23,.85) 0%,rgba(18,20,23,.45) 60%,rgba(18,20,23,0) 100%);padding-bottom:28px">
           <div style="max-width:1400px;margin:0 auto;padding:{{ hdrPad }};display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:nowrap">
         <a href="#/" style="flex:none;display:flex;align-items:center;gap:12px;color:#fff" style-hover="color:#fff">
-          <span style="width:38px;height:38px;border-radius:50%;background:#c4262e;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:19px;color:#fff">N</span>
-          <span style="font-weight:900;font-size:{{ logoSize }};letter-spacing:-.01em;white-space:nowrap">The Nile Pen</span>
+          <img src="/logo-mark.svg" alt="" width="42" height="42" style="flex:none;width:42px;height:42px;border-radius:50%"><span style="display:flex;flex-direction:column;gap:3px;white-space:nowrap"><span style="font-family:'Libre Baskerville',Georgia,serif;font-size:{{ logoSize }};line-height:1.2;letter-spacing:.14em;text-transform:uppercase">The Nile Pen</span><span style="font-size:{{ sloganSize }};line-height:1.2;font-weight:700;letter-spacing:.04em;color:#9fd6de">Young Nation Speaks</span></span>
         </a>
         <sc-if value="{{ desk }}" hint-placeholder-val="{{ true }}"><nav style="flex:0 1 auto;min-width:0;display:flex;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:2px;padding:6px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)">
           <sc-for list="{{ nav }}" as="n" hint-placeholder-count="8">
@@ -725,8 +725,7 @@ input::placeholder,textarea::placeholder{color:#8a8f95}
         <header style="position:absolute;top:0;left:0;right:0;z-index:10;background:linear-gradient(180deg,rgba(18,20,23,.85) 0%,rgba(18,20,23,.45) 60%,rgba(18,20,23,0) 100%);padding-bottom:28px">
           <div style="max-width:1400px;margin:0 auto;padding:{{ hdrPad }};display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:nowrap">
         <a href="#/" style="flex:none;display:flex;align-items:center;gap:12px;color:#fff" style-hover="color:#fff">
-          <span style="width:38px;height:38px;border-radius:50%;background:#c4262e;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:19px;color:#fff">N</span>
-          <span style="font-weight:900;font-size:{{ logoSize }};letter-spacing:-.01em;white-space:nowrap">The Nile Pen</span>
+          <img src="/logo-mark.svg" alt="" width="42" height="42" style="flex:none;width:42px;height:42px;border-radius:50%"><span style="display:flex;flex-direction:column;gap:3px;white-space:nowrap"><span style="font-family:'Libre Baskerville',Georgia,serif;font-size:{{ logoSize }};line-height:1.2;letter-spacing:.14em;text-transform:uppercase">The Nile Pen</span><span style="font-size:{{ sloganSize }};line-height:1.2;font-weight:700;letter-spacing:.04em;color:#9fd6de">Young Nation Speaks</span></span>
         </a>
         <sc-if value="{{ desk }}" hint-placeholder-val="{{ true }}"><nav style="flex:0 1 auto;min-width:0;display:flex;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:2px;padding:6px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)">
           <sc-for list="{{ nav }}" as="n" hint-placeholder-count="8">
@@ -1065,8 +1064,7 @@ input::placeholder,textarea::placeholder{color:#8a8f95}
     <div style="max-width:1240px;margin:0 auto;padding:48px 24px 32px;display:flex;flex-wrap:wrap;gap:36px">
       <div style="flex:2 1 300px;display:flex;flex-direction:column;gap:12px;max-width:420px">
         <a href="#/" style="display:flex;align-items:center;gap:10px;color:#fff" style-hover="color:#fff">
-          <span style="width:28px;height:28px;background:#c4262e;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:16px">N</span>
-          <span style="font-weight:900;font-size:22px">The Nile Pen</span>
+          <img src="/logo-mark.svg" alt="" width="48" height="48" style="flex:none;width:48px;height:48px;border-radius:50%"><span style="display:flex;flex-direction:column;gap:3px;white-space:nowrap"><span style="font-family:'Libre Baskerville',Georgia,serif;font-size:19px;line-height:1.2;letter-spacing:.14em;text-transform:uppercase">The Nile Pen</span><span style="font-size:13px;line-height:1.2;font-weight:700;letter-spacing:.04em;color:#9fd6de">Young Nation Speaks</span></span>
         </a>
         <p style="margin:0;font-size:15px;line-height:1.6">Independent voices on climate justice, South Sudan politics &amp; human rights. For Africans, the diaspora &amp; everyone paying attention.</p>
       </div>
@@ -1098,7 +1096,7 @@ const TONE = { 'south-sudan': '#121417', 'human-rights': '#3a1418', 'diaspora': 
 const svgUri = x => 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(x);
 const CARD = (slug, n = 0) => { let p = ''; for (let i = 0; i < 11; i++) { const y = 40 + i * 90 + ((n * 37 + i * 13) % 50); const red = i === 5; p += '<path d="M-100 ' + y + ' C 400 ' + (y - 110 - (n % 3) * 20) + ', 900 ' + (y + 150) + ', 1700 ' + (y - 30) + '" fill="none" stroke="' + (red ? '#c4262e' : '#ffffff') + '" stroke-opacity="' + (red ? .85 : .09) + '" stroke-width="' + (red ? 6 : 3) + '"/>'; } return svgUri('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice"><rect width="1600" height="1000" fill="' + (TONE[slug] || '#121417') + '"/>' + p + '</svg>'); };
 const AV = (name, bg = '#e9eaec', fg = '#121417') => { const w = name.split(' '); const ini = w.length > 1 ? w[0][0] + w[w.length - 1][0] : w[0][0]; return svgUri('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect width="200" height="200" fill="' + bg + '"/><text x="100" y="100" dy=".35em" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="900" font-size="72" fill="' + fg + '">' + ini + '</text></svg>'); };
-const LOGO = AV('N', '#c4262e', '#ffffff');
+const LOGO = '/logo-mark.svg';
 const CARD_TOPICS = ['south-sudan', 'human-rights', 'diaspora'];
 const TOPICS = [
   { slug: 'climate', name: 'Climate Justice', nav: 'Climate', desc: 'Examining the intersection of ecological collapse, historical responsibility, and African futures.' },
@@ -1358,7 +1356,7 @@ class Component extends DCLogic {
       ...(() => { const m = !!this.state.mob, s = !!this.state.sm, open = m && !!this.state.menu; 
         return { mob: m, desk: !m, menuOpen: open,
           openMenu: () => this.setState({ menu: true }), closeMenu: () => this.setState({ menu: false }),
-          hdrPad: s ? '14px 16px' : m ? '18px 24px' : '22px 32px', logoSize: s ? '18px' : '22px',
+          hdrPad: s ? '14px 16px' : m ? '18px 24px' : '22px 32px', logoSize: s ? '12px' : '16px', sloganSize: s ? '10px' : '12px',
           subPad: s ? '11px 16px' : '6px 6px 6px 20px', subLabel: 'Subscribe', subArrow: s ? 'none' : 'flex',
           heroPad: s ? '0 20px 32px' : '0 32px 48px', homeH: s ? 'max(520px,88svh)' : 'max(420px,100vh)',
           slidePad: s ? '0 20px 44px' : '0 max(24px,calc((100vw - 1240px) / 2 + 24px)) 48px',
